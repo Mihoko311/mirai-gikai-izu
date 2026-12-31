@@ -9,29 +9,29 @@
       "status": "held",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "sort_order": 1,
-      "summary": "6月12日から7月2日まで。報告6件と議案11件の計17件を収録。一般質問8人の答弁要旨は議会だより89号に掲載済みですが目視転記待ちです。"
+      "summary": "6月12日から7月2日まで。報告6件と議案11件の計17件を収録。一般質問8人の答弁要旨は議会だより89号（2026年8月1日発行）から転記しました。"
     },
     {
       "id": "r8-july-extra",
       "name": "令和8年7月臨時会",
       "kind": "臨時会",
-      "starts_on": null,
-      "ends_on": null,
+      "starts_on": "2026-07-24",
+      "ends_on": "2026-07-24",
       "status": "held",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "sort_order": 2,
-      "summary": "補正予算2件が可決されました。開催日は公式資料で未確認です。"
+      "summary": "7月24日に開催され、補正予算2件が可決されました（議会だより90号）。"
     },
     {
       "id": "r8-september",
       "name": "令和8年9月定例会",
       "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
+      "starts_on": "2026-09-03",
+      "ends_on": "2026-09-30",
       "status": "held",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "sort_order": 3,
-      "summary": "議案23件、諮問1件、発議2件、請願1件の計27件を収録。請願第1号は不採択でした。一般質問8人の答弁要旨は議会だより90号に掲載済みですが目視転記待ちです。会期日程は公式資料で未確認です。"
+      "summary": "9月3日から9月30日まで。報告4件、議案23件、諮問1件、発議2件、請願1件の計31件を収録。請願第1号は不採択でした。一般質問11人の答弁要旨は議会だより90号（2026年11月1日発行）から転記しました。"
     },
     {
       "id": "r8-december",
@@ -40,9 +40,9 @@
       "starts_on": "2026-11-30",
       "ends_on": "2026-12-22",
       "status": "held",
-      "source_url": "https://www.city.izu.shizuoka.jp/shiseijoho/4/index.html",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
       "sort_order": 4,
-      "summary": "11月30日から12月22日まで。2026年12月24日確認時点で、議案一覧・審議結果は公式サイトに未掲載です（議決結果一覧の最新は令和7年分、会議録の最新は9月定例会、議会だより最新90号は9月分）。議案質疑通告書で確認できた議案第79号のみ収録済みで、一般質問10人は通告段階です。公式掲載後に追加します。"
+      "summary": "11月30日から12月22日まで。議案22件、諮問1件、発議1件の計24件を収録し、審議結果は令和8年全体議決結果（2026年12月25日更新）で確認しました。一般質問10人は通告段階で、答弁要旨は議会だより最新90号（9月分）に未掲載のため、次号掲載後に追加します。"
     },
     {
       "id": "r9-march",
@@ -53,7 +53,7 @@
       "status": "scheduled",
       "source_url": "https://www.city.izu.shizuoka.jp/shiseijoho/4/index.html",
       "sort_order": 5,
-      "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
+      "summary": "開催予定です。2026年12月31日確認時点で、日程・議案・質問者は公式サイトに未公表です。"
     }
   ],
   "bills": [
@@ -129,7 +129,7 @@
       "number_label": "議案第42号",
       "kind": "議案",
       "title": "専決処分の報告及びその承認について（伊豆市税条例の一部改正）",
-      "result": "承認",
+      "result": "報告・承認",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 7
@@ -140,7 +140,7 @@
       "number_label": "議案第43号",
       "kind": "議案",
       "title": "専決処分の報告及びその承認について（伊豆市国民健康保険税条例等の一部改正）",
-      "result": "承認",
+      "result": "報告・承認",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf",
       "source_is_pdf": true,
       "sort_order": 8
@@ -275,7 +275,7 @@
       "result": "認定（賛成11・反対2）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 1
+      "sort_order": 5
     },
     {
       "id": "izu-r8-september-02",
@@ -286,7 +286,7 @@
       "result": "認定（賛成11・反対2）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 2
+      "sort_order": 6
     },
     {
       "id": "izu-r8-september-03",
@@ -297,7 +297,7 @@
       "result": "認定（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 3
+      "sort_order": 7
     },
     {
       "id": "izu-r8-september-04",
@@ -308,7 +308,7 @@
       "result": "認定（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 4
+      "sort_order": 8
     },
     {
       "id": "izu-r8-september-05",
@@ -319,7 +319,7 @@
       "result": "認定（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 5
+      "sort_order": 9
     },
     {
       "id": "izu-r8-september-06",
@@ -330,7 +330,7 @@
       "result": "認定（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 6
+      "sort_order": 10
     },
     {
       "id": "izu-r8-september-07",
@@ -341,7 +341,7 @@
       "result": "認定（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 7
+      "sort_order": 11
     },
     {
       "id": "izu-r8-september-08",
@@ -352,18 +352,18 @@
       "result": "認定（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 8
+      "sort_order": 12
     },
     {
       "id": "izu-r8-september-09",
       "session_id": "r8-september",
       "number_label": "議案第63号",
       "kind": "議案",
-      "title": "令和7年度伊豆市山田財産区特別会計歳入歳出決算の認定について",
+      "title": "令和7年度伊豆市市山財産区特別会計歳入歳出決算の認定について",
       "result": "認定（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 9
+      "sort_order": 13
     },
     {
       "id": "izu-r8-september-10",
@@ -374,7 +374,7 @@
       "result": "認定（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 10
+      "sort_order": 14
     },
     {
       "id": "izu-r8-september-11",
@@ -385,7 +385,7 @@
       "result": "認定（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 11
+      "sort_order": 15
     },
     {
       "id": "izu-r8-september-12",
@@ -396,7 +396,7 @@
       "result": "認定（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 12
+      "sort_order": 16
     },
     {
       "id": "izu-r8-september-13",
@@ -407,7 +407,7 @@
       "result": "認定（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 13
+      "sort_order": 17
     },
     {
       "id": "izu-r8-september-14",
@@ -418,7 +418,7 @@
       "result": "認定（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 14
+      "sort_order": 18
     },
     {
       "id": "izu-r8-september-15",
@@ -429,7 +429,7 @@
       "result": "可決（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 15
+      "sort_order": 19
     },
     {
       "id": "izu-r8-september-16",
@@ -440,7 +440,7 @@
       "result": "可決",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 16
+      "sort_order": 20
     },
     {
       "id": "izu-r8-september-17",
@@ -451,7 +451,7 @@
       "result": "可決",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 17
+      "sort_order": 21
     },
     {
       "id": "izu-r8-september-18",
@@ -462,7 +462,7 @@
       "result": "可決（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 18
+      "sort_order": 22
     },
     {
       "id": "izu-r8-september-19",
@@ -473,7 +473,7 @@
       "result": "可決（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 19
+      "sort_order": 23
     },
     {
       "id": "izu-r8-september-20",
@@ -484,7 +484,7 @@
       "result": "可決（賛成11・反対2）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 20
+      "sort_order": 24
     },
     {
       "id": "izu-r8-september-21",
@@ -495,7 +495,7 @@
       "result": "可決（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 21
+      "sort_order": 25
     },
     {
       "id": "izu-r8-september-22",
@@ -506,7 +506,7 @@
       "result": "可決（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 22
+      "sort_order": 26
     },
     {
       "id": "izu-r8-september-23",
@@ -517,7 +517,7 @@
       "result": "可決",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 23
+      "sort_order": 27
     },
     {
       "id": "izu-r8-september-24",
@@ -528,7 +528,7 @@
       "result": "適任",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 24
+      "sort_order": 28
     },
     {
       "id": "izu-r8-september-25",
@@ -539,7 +539,7 @@
       "result": "可決（賛成12・反対1）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 25
+      "sort_order": 29
     },
     {
       "id": "izu-r8-september-26",
@@ -550,7 +550,7 @@
       "result": "可決（賛成11・反対2）",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 26
+      "sort_order": 30
     },
     {
       "id": "izu-r8-september-27",
@@ -561,18 +561,315 @@
       "result": "不採択",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf",
       "source_is_pdf": true,
-      "sort_order": 27
+      "sort_order": 31
+    },
+    {
+      "id": "izu-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "報告第11号",
+      "kind": "報告",
+      "title": "専決処分の報告について（地方自治法の一部を改正する法律等の施行に伴う関係条例の整理に関する条例の制定）",
+      "result": "報告",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "izu-r8-september-29",
+      "session_id": "r8-september",
+      "number_label": "報告第12号",
+      "kind": "報告",
+      "title": "専決処分の報告について（伊豆市景観まちづくり条例の一部改正）",
+      "result": "報告",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "izu-r8-september-30",
+      "session_id": "r8-september",
+      "number_label": "報告第13号",
+      "kind": "報告",
+      "title": "令和7年度伊豆市健全化判断比率の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "izu-r8-september-31",
+      "session_id": "r8-september",
+      "number_label": "報告第14号",
+      "kind": "報告",
+      "title": "令和7年度伊豆市資金不足比率の報告について",
+      "result": "報告",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
     },
     {
       "id": "izu-r8-december-01",
       "session_id": "r8-december",
+      "number_label": "議案第78号",
+      "kind": "議案",
+      "title": "令和8年度伊豆市一般会計補正予算（第6回）",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "izu-r8-december-02",
+      "session_id": "r8-december",
       "number_label": "議案第79号",
       "kind": "議案",
       "title": "令和8年度伊豆市一般会計補正予算（第7回）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812giannsitugituukokusho.pdf",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
       "source_is_pdf": true,
-      "sort_order": 1
+      "sort_order": 2
+    },
+    {
+      "id": "izu-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "議案第80号",
+      "kind": "議案",
+      "title": "令和8年度伊豆市水道事業会計補正予算（第2回）",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "izu-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "議案第81号",
+      "kind": "議案",
+      "title": "令和8年度伊豆市下水道事業会計補正予算（第2回）",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "izu-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "議案第82号",
+      "kind": "議案",
+      "title": "令和8年度伊豆市門野原財産区特別会計補正予算（第1回）",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "izu-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議案第83号",
+      "kind": "議案",
+      "title": "令和8年度伊豆市田沢財産区特別会計補正予算（第1回）",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "izu-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議案第84号",
+      "kind": "議案",
+      "title": "令和8年度伊豆市矢熊財産区特別会計補正予算（第1回）",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "izu-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議案第85号",
+      "kind": "議案",
+      "title": "伊豆市財政事情の作成及び公表に関する条例及び伊豆市水道事業及び下水道事業の設置等に関する条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "izu-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議案第86号",
+      "kind": "議案",
+      "title": "伊豆市職員の給与に関する条例等の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "izu-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議案第87号",
+      "kind": "議案",
+      "title": "伊豆市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "izu-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "議案第88号",
+      "kind": "議案",
+      "title": "伊豆市地域包括支援センターの職員等に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "izu-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "議案第89号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "izu-r8-december-13",
+      "session_id": "r8-december",
+      "number_label": "議案第90号",
+      "kind": "議案",
+      "title": "静岡地方税滞納整理機構規約の変更について",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "izu-r8-december-14",
+      "session_id": "r8-december",
+      "number_label": "議案第91号",
+      "kind": "議案",
+      "title": "伊豆市沼津市衛生施設組合規約の一部変更について",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "izu-r8-december-15",
+      "session_id": "r8-december",
+      "number_label": "議案第92号",
+      "kind": "議案",
+      "title": "伊豆市沼津市衛生施設組合の解散について",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "izu-r8-december-16",
+      "session_id": "r8-december",
+      "number_label": "議案第93号",
+      "kind": "議案",
+      "title": "伊豆市沼津市衛生施設組合の解散に伴う財産処分について",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "izu-r8-december-17",
+      "session_id": "r8-december",
+      "number_label": "議案第94号",
+      "kind": "議案",
+      "title": "公の施設の指定管理者の指定について（修善寺温泉筥湯）",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "izu-r8-december-18",
+      "session_id": "r8-december",
+      "number_label": "議案第95号",
+      "kind": "議案",
+      "title": "公の施設の指定管理者の指定について（恋人岬関連施設）",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "izu-r8-december-19",
+      "session_id": "r8-december",
+      "number_label": "議案第96号",
+      "kind": "議案",
+      "title": "公の施設の指定管理者の指定について（狩野川記念公園）",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "izu-r8-december-20",
+      "session_id": "r8-december",
+      "number_label": "議案第97号",
+      "kind": "議案",
+      "title": "公の施設の指定管理者の指定について（狩野ドーム・狩野グラウンド）",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "izu-r8-december-21",
+      "session_id": "r8-december",
+      "number_label": "議案第98号",
+      "kind": "議案",
+      "title": "伊豆市監査委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "izu-r8-december-22",
+      "session_id": "r8-december",
+      "number_label": "諮問第2号",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "適任",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "izu-r8-december-23",
+      "session_id": "r8-december",
+      "number_label": "議案第99号",
+      "kind": "議案",
+      "title": "令和8年度伊豆市一般会計補正予算（第8回）",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "izu-r8-december-24",
+      "session_id": "r8-december",
+      "number_label": "発議第3号",
+      "kind": "発議",
+      "title": "伊豆市議会個人情報保護条例の一部改正について",
+      "result": "可決",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
     }
   ],
   "bill_contents": [
@@ -621,15 +918,15 @@
     {
       "bill_id": "izu-r8-june-07",
       "level": "normal",
-      "summary": "「専決処分の報告及びその承認について（伊豆市税条例の一部改正）」は、令和8年6月定例会の公式資料に議案第42号として掲載されています。結果は「承認」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「専決処分の報告及びその承認について（伊豆市税条例の一部改正）」は、令和8年6月定例会の公式資料に議案第42号として掲載されています。結果は「承認」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "summary": "「専決処分の報告及びその承認について（伊豆市税条例の一部改正）」は、令和8年6月定例会の公式資料に議案第42号として掲載されています。結果は「報告・承認」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「専決処分の報告及びその承認について（伊豆市税条例の一部改正）」は、令和8年6月定例会の公式資料に議案第42号として掲載されています。結果は「報告・承認」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
       "bill_id": "izu-r8-june-08",
       "level": "normal",
-      "summary": "「専決処分の報告及びその承認について（伊豆市国民健康保険税条例等の一部改正）」は、令和8年6月定例会の公式資料に議案第43号として掲載されています。結果は「承認」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「専決処分の報告及びその承認について（伊豆市国民健康保険税条例等の一部改正）」は、令和8年6月定例会の公式資料に議案第43号として掲載されています。結果は「承認」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "summary": "「専決処分の報告及びその承認について（伊豆市国民健康保険税条例等の一部改正）」は、令和8年6月定例会の公式資料に議案第43号として掲載されています。結果は「報告・承認」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「専決処分の報告及びその承認について（伊豆市国民健康保険税条例等の一部改正）」は、令和8年6月定例会の公式資料に議案第43号として掲載されています。結果は「報告・承認」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
     },
     {
@@ -768,8 +1065,8 @@
     {
       "bill_id": "izu-r8-september-09",
       "level": "normal",
-      "summary": "「令和7年度伊豆市山田財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第63号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和7年度伊豆市山田財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第63号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "summary": "「令和7年度伊豆市市山財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第63号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市市山財産区特別会計歳入歳出決算の認定について」は、令和8年9月定例会の公式資料に議案第63号として掲載されています。結果は「認定（賛成12・反対1）」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
@@ -899,11 +1196,340 @@
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     },
     {
+      "bill_id": "izu-r8-september-28",
+      "level": "normal",
+      "summary": "「専決処分の報告について（地方自治法の一部を改正する法律等の施行に伴う関係条例の整理に関する条例の制定）」は、令和8年9月定例会の公式資料に報告第11号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「専決処分の報告について（地方自治法の一部を改正する法律等の施行に伴う関係条例の整理に関する条例の制定）」は、令和8年9月定例会の公式資料に報告第11号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-september-29",
+      "level": "normal",
+      "summary": "「専決処分の報告について（伊豆市景観まちづくり条例の一部改正）」は、令和8年9月定例会の公式資料に報告第12号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「専決処分の報告について（伊豆市景観まちづくり条例の一部改正）」は、令和8年9月定例会の公式資料に報告第12号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-september-30",
+      "level": "normal",
+      "summary": "「令和7年度伊豆市健全化判断比率の報告について」は、令和8年9月定例会の公式資料に報告第13号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市健全化判断比率の報告について」は、令和8年9月定例会の公式資料に報告第13号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-september-31",
+      "level": "normal",
+      "summary": "「令和7年度伊豆市資金不足比率の報告について」は、令和8年9月定例会の公式資料に報告第14号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和7年度伊豆市資金不足比率の報告について」は、令和8年9月定例会の公式資料に報告第14号として掲載されています。結果は「報告」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
       "bill_id": "izu-r8-december-01",
       "level": "normal",
-      "summary": "「令和8年度伊豆市一般会計補正予算（第7回）」は、令和8年12月定例会の公式資料に議案第79号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "body": "「令和8年度伊豆市一般会計補正予算（第7回）」は、令和8年12月定例会の公式資料に議案第79号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
-      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812giannsitugituukokusho.pdf"
+      "summary": "「令和8年度伊豆市一般会計補正予算（第6回）」は、令和8年12月定例会の公式資料に議案第78号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市一般会計補正予算（第6回）」は、令和8年12月定例会の公式資料に議案第78号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-02",
+      "level": "normal",
+      "summary": "「令和8年度伊豆市一般会計補正予算（第7回）」は、令和8年12月定例会の公式資料に議案第79号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市一般会計補正予算（第7回）」は、令和8年12月定例会の公式資料に議案第79号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-03",
+      "level": "normal",
+      "summary": "「令和8年度伊豆市水道事業会計補正予算（第2回）」は、令和8年12月定例会の公式資料に議案第80号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市水道事業会計補正予算（第2回）」は、令和8年12月定例会の公式資料に議案第80号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-04",
+      "level": "normal",
+      "summary": "「令和8年度伊豆市下水道事業会計補正予算（第2回）」は、令和8年12月定例会の公式資料に議案第81号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市下水道事業会計補正予算（第2回）」は、令和8年12月定例会の公式資料に議案第81号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-05",
+      "level": "normal",
+      "summary": "「令和8年度伊豆市門野原財産区特別会計補正予算（第1回）」は、令和8年12月定例会の公式資料に議案第82号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市門野原財産区特別会計補正予算（第1回）」は、令和8年12月定例会の公式資料に議案第82号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-06",
+      "level": "normal",
+      "summary": "「令和8年度伊豆市田沢財産区特別会計補正予算（第1回）」は、令和8年12月定例会の公式資料に議案第83号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市田沢財産区特別会計補正予算（第1回）」は、令和8年12月定例会の公式資料に議案第83号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-07",
+      "level": "normal",
+      "summary": "「令和8年度伊豆市矢熊財産区特別会計補正予算（第1回）」は、令和8年12月定例会の公式資料に議案第84号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市矢熊財産区特別会計補正予算（第1回）」は、令和8年12月定例会の公式資料に議案第84号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-08",
+      "level": "normal",
+      "summary": "「伊豆市財政事情の作成及び公表に関する条例及び伊豆市水道事業及び下水道事業の設置等に関する条例の一部改正について」は、令和8年12月定例会の公式資料に議案第85号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市財政事情の作成及び公表に関する条例及び伊豆市水道事業及び下水道事業の設置等に関する条例の一部改正について」は、令和8年12月定例会の公式資料に議案第85号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-09",
+      "level": "normal",
+      "summary": "「伊豆市職員の給与に関する条例等の一部改正について」は、令和8年12月定例会の公式資料に議案第86号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市職員の給与に関する条例等の一部改正について」は、令和8年12月定例会の公式資料に議案第86号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-10",
+      "level": "normal",
+      "summary": "「伊豆市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部改正について」は、令和8年12月定例会の公式資料に議案第87号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部改正について」は、令和8年12月定例会の公式資料に議案第87号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-11",
+      "level": "normal",
+      "summary": "「伊豆市地域包括支援センターの職員等に関する基準を定める条例の一部改正について」は、令和8年12月定例会の公式資料に議案第88号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市地域包括支援センターの職員等に関する基準を定める条例の一部改正について」は、令和8年12月定例会の公式資料に議案第88号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-12",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について」は、令和8年12月定例会の公式資料に議案第89号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「工事請負契約の締結について」は、令和8年12月定例会の公式資料に議案第89号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-13",
+      "level": "normal",
+      "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年12月定例会の公式資料に議案第90号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年12月定例会の公式資料に議案第90号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-14",
+      "level": "normal",
+      "summary": "「伊豆市沼津市衛生施設組合規約の一部変更について」は、令和8年12月定例会の公式資料に議案第91号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市沼津市衛生施設組合規約の一部変更について」は、令和8年12月定例会の公式資料に議案第91号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-15",
+      "level": "normal",
+      "summary": "「伊豆市沼津市衛生施設組合の解散について」は、令和8年12月定例会の公式資料に議案第92号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市沼津市衛生施設組合の解散について」は、令和8年12月定例会の公式資料に議案第92号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-16",
+      "level": "normal",
+      "summary": "「伊豆市沼津市衛生施設組合の解散に伴う財産処分について」は、令和8年12月定例会の公式資料に議案第93号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市沼津市衛生施設組合の解散に伴う財産処分について」は、令和8年12月定例会の公式資料に議案第93号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-17",
+      "level": "normal",
+      "summary": "「公の施設の指定管理者の指定について（修善寺温泉筥湯）」は、令和8年12月定例会の公式資料に議案第94号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「公の施設の指定管理者の指定について（修善寺温泉筥湯）」は、令和8年12月定例会の公式資料に議案第94号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-18",
+      "level": "normal",
+      "summary": "「公の施設の指定管理者の指定について（恋人岬関連施設）」は、令和8年12月定例会の公式資料に議案第95号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「公の施設の指定管理者の指定について（恋人岬関連施設）」は、令和8年12月定例会の公式資料に議案第95号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-19",
+      "level": "normal",
+      "summary": "「公の施設の指定管理者の指定について（狩野川記念公園）」は、令和8年12月定例会の公式資料に議案第96号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「公の施設の指定管理者の指定について（狩野川記念公園）」は、令和8年12月定例会の公式資料に議案第96号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-20",
+      "level": "normal",
+      "summary": "「公の施設の指定管理者の指定について（狩野ドーム・狩野グラウンド）」は、令和8年12月定例会の公式資料に議案第97号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「公の施設の指定管理者の指定について（狩野ドーム・狩野グラウンド）」は、令和8年12月定例会の公式資料に議案第97号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-21",
+      "level": "normal",
+      "summary": "「伊豆市監査委員の選任について」は、令和8年12月定例会の公式資料に議案第98号として掲載されています。結果は「同意」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市監査委員の選任について」は、令和8年12月定例会の公式資料に議案第98号として掲載されています。結果は「同意」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-22",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年12月定例会の公式資料に諮問第2号として掲載されています。結果は「適任」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年12月定例会の公式資料に諮問第2号として掲載されています。結果は「適任」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-23",
+      "level": "normal",
+      "summary": "「令和8年度伊豆市一般会計補正予算（第8回）」は、令和8年12月定例会の公式資料に議案第99号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「令和8年度伊豆市一般会計補正予算（第8回）」は、令和8年12月定例会の公式資料に議案第99号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-december-24",
+      "level": "normal",
+      "summary": "「伊豆市議会個人情報保護条例の一部改正について」は、令和8年12月定例会の公式資料に発議第3号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "body": "「伊豆市議会個人情報保護条例の一部改正について」は、令和8年12月定例会の公式資料に発議第3号として掲載されています。結果は「可決」です。公式資料（伊豆市公式ウェブサイト議会ページ・議会だより）に基づきます。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8giketukekkazenntai.pdf"
+    },
+    {
+      "bill_id": "izu-r8-june-01",
+      "level": "detailed",
+      "summary": "令和8年6月定例会の報告第5号「専決処分の報告について（物損事故に伴う和解及び損害賠償の額の決定）」の詳しい版です。結果は「報告」です。",
+      "body": "「専決処分の報告について（物損事故に伴う和解及び損害賠償の額の決定）」は令和8年6月定例会に報告第5号として提出・報告され、結果は「報告」でした。議会だより89号では、令和8年6月定例会で審議した議案等として掲載され、結果は「報告」です。同号にこの案件の質疑・答弁の要旨の掲載はないため、公式資料で確認できる範囲にとどめています。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "izu-r8-june-02",
+      "level": "detailed",
+      "summary": "令和8年6月定例会の報告第6号「専決処分の報告について（市有財産の管理事故に伴う和解及び損害賠償の額の決定）」の詳しい版です。結果は「報告」です。",
+      "body": "「専決処分の報告について（市有財産の管理事故に伴う和解及び損害賠償の額の決定）」は令和8年6月定例会に報告第6号として提出・報告され、結果は「報告」でした。議会だより89号では、令和8年6月定例会で審議した議案等として掲載され、結果は「報告」です。同号にこの案件の質疑・答弁の要旨の掲載はないため、公式資料で確認できる範囲にとどめています。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "izu-r8-june-03",
+      "level": "detailed",
+      "summary": "令和8年6月定例会の報告第7号「専決処分の報告について（物損事故に伴う和解及び損害賠償の額の決定）」の詳しい版です。結果は「報告」です。",
+      "body": "「専決処分の報告について（物損事故に伴う和解及び損害賠償の額の決定）」は令和8年6月定例会に報告第7号として提出・報告され、結果は「報告」でした。議会だより89号では、令和8年6月定例会で審議した議案等として掲載され、結果は「報告」です。同号にこの案件の質疑・答弁の要旨の掲載はないため、公式資料で確認できる範囲にとどめています。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "izu-r8-june-04",
+      "level": "detailed",
+      "summary": "令和8年6月定例会の報告第8号「令和7年度伊豆市一般会計予算の繰越明許費の報告について」の詳しい版です。結果は「報告」です。",
+      "body": "「令和7年度伊豆市一般会計予算の繰越明許費の報告について」は令和8年6月定例会に報告第8号として提出・報告され、結果は「報告」でした。議会だより89号では、令和8年6月定例会で審議した議案等として掲載され、結果は「報告」です。同号にこの案件の質疑・答弁の要旨の掲載はないため、公式資料で確認できる範囲にとどめています。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "izu-r8-june-05",
+      "level": "detailed",
+      "summary": "令和8年6月定例会の報告第9号「令和7年度伊豆市水道事業会計予算の繰越しの報告について」の詳しい版です。結果は「報告」です。",
+      "body": "「令和7年度伊豆市水道事業会計予算の繰越しの報告について」は令和8年6月定例会に報告第9号として提出・報告され、結果は「報告」でした。議会だより89号では、令和8年6月定例会で審議した議案等として掲載され、結果は「報告」です。同号にこの案件の質疑・答弁の要旨の掲載はないため、公式資料で確認できる範囲にとどめています。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "izu-r8-june-06",
+      "level": "detailed",
+      "summary": "令和8年6月定例会の報告第10号「令和7年度伊豆市下水道事業会計予算の繰越しの報告について」の詳しい版です。結果は「報告」です。",
+      "body": "「令和7年度伊豆市下水道事業会計予算の繰越しの報告について」は令和8年6月定例会に報告第10号として提出・報告され、結果は「報告」でした。議会だより89号では、令和8年6月定例会で審議した議案等として掲載され、結果は「報告」です。同号にこの案件の質疑・答弁の要旨の掲載はないため、公式資料で確認できる範囲にとどめています。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "izu-r8-june-07",
+      "level": "detailed",
+      "summary": "令和8年6月定例会の議案第42号「専決処分の報告及びその承認について（伊豆市税条例の一部改正）」の詳しい版です。結果は「報告・承認」です。",
+      "body": "「専決処分の報告及びその承認について（伊豆市税条例の一部改正）」は令和8年6月定例会に議案第42号として提出・報告され、結果は「報告・承認」でした。議会だより89号では、令和8年6月定例会で審議した議案等として掲載され、結果は「報告・承認」です。同号にこの案件の質疑・答弁の要旨の掲載はないため、公式資料で確認できる範囲にとどめています。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "izu-r8-june-08",
+      "level": "detailed",
+      "summary": "令和8年6月定例会の議案第43号「専決処分の報告及びその承認について（伊豆市国民健康保険税条例等の一部改正）」の詳しい版です。結果は「報告・承認」です。",
+      "body": "「専決処分の報告及びその承認について（伊豆市国民健康保険税条例等の一部改正）」は令和8年6月定例会に議案第43号として提出・報告され、結果は「報告・承認」でした。議会だより89号では、令和8年6月定例会で審議した議案等として掲載され、結果は「報告・承認」です。同号にこの案件の質疑・答弁の要旨の掲載はないため、公式資料で確認できる範囲にとどめています。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "izu-r8-june-09",
+      "level": "detailed",
+      "summary": "令和8年6月定例会の議案第44号「令和8年度伊豆市一般会計補正予算（第1回）」の詳しい版です。結果は「可決（賛成12・反対1）」です。",
+      "body": "「令和8年度伊豆市一般会計補正予算（第1回）」は令和8年6月定例会に議案第44号として提出・報告され、結果は「可決（賛成12・反対1）」でした。議会だより89号の賛否表では賛成12・反対1で可決されました。同号の議案質疑・委員会記事にこの補正予算の質疑・答弁の掲載はありません。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "izu-r8-june-10",
+      "level": "detailed",
+      "summary": "令和8年6月定例会の議案第45号「令和8年度伊豆市一般会計補正予算（第2回）」の詳しい版です。結果は「可決（賛成12・反対1）」です。",
+      "body": "「令和8年度伊豆市一般会計補正予算（第2回）」は令和8年6月定例会に議案第45号として提出・報告され、結果は「可決（賛成12・反対1）」でした。議会だより89号の賛否表では賛成12・反対1で可決されました。教育厚生委員会では社会体育施設へのスポットクーラーの設置台数・効果・避難所の暑さ対策が質疑され、市側は地域未来交付金（地域防災緊急整備型）の資機材導入交付金を財源とし、性能は概ねバレーボールコート1面を冷やす程度で、狩野ドームは3面で3台、中伊豆社会体育館・土肥社会体育館は大体2面で2台、避難所としても十分機能すると答弁しました。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "izu-r8-june-11",
+      "level": "detailed",
+      "summary": "令和8年6月定例会の議案第46号「令和8年度伊豆市国民健康保険特別会計補正予算（第1回）」の詳しい版です。結果は「可決」です。",
+      "body": "「令和8年度伊豆市国民健康保険特別会計補正予算（第1回）」は令和8年6月定例会に議案第46号として提出・報告され、結果は「可決」でした。議会だより89号では、令和8年6月定例会で審議した議案等として掲載され、結果は「可決」です。同号にこの案件の質疑・答弁の要旨の掲載はないため、公式資料で確認できる範囲にとどめています。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "izu-r8-june-12",
+      "level": "detailed",
+      "summary": "令和8年6月定例会の議案第47号「伊豆市印鑑条例及び伊豆市手数料徴収条例の一部改正について」の詳しい版です。結果は「可決（賛成12・反対1）」です。",
+      "body": "「伊豆市印鑑条例及び伊豆市手数料徴収条例の一部改正について」は令和8年6月定例会に議案第47号として提出・報告され、結果は「可決（賛成12・反対1）」でした。議会だより89号の賛否表では賛成12・反対1で可決されました。同号の議案質疑・委員会記事にこの条例改正の質疑・答弁の掲載はありません。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "izu-r8-june-13",
+      "level": "detailed",
+      "summary": "令和8年6月定例会の議案第48号「伊豆市行政手続条例の一部改正について」の詳しい版です。結果は「可決」です。",
+      "body": "「伊豆市行政手続条例の一部改正について」は令和8年6月定例会に議案第48号として提出・報告され、結果は「可決」でした。議会だより89号では、令和8年6月定例会で審議した議案等として掲載され、結果は「可決」です。同号にこの案件の質疑・答弁の要旨の掲載はないため、公式資料で確認できる範囲にとどめています。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "izu-r8-june-14",
+      "level": "detailed",
+      "summary": "令和8年6月定例会の議案第49号「伊豆市下水道条例等の一部改正について」の詳しい版です。結果は「可決（賛成11・反対2）」です。",
+      "body": "「伊豆市下水道条例等の一部改正について」は令和8年6月定例会に議案第49号として提出・報告され、結果は「可決（賛成11・反対2）」でした。議会だより89号の賛否表では賛成11・反対2で可決され、討論も行われました。6月22日の議案質疑では一世帯1か月当たりの料金が問われ、市側は口径13mmメーターで月20m3の場合、水道は基本料金892円と従量料金126円/m3×20m3＝2,520円で月額3,372円、下水道は基本料金486円と従量料金164円/m3×20m3＝3,280円を加え月額3,766円、合計月額7,138円と答弁しました。総務経済委員会では使用料について市民が納得できる段階的対応が問われ、市側は5年間平均で実施し5年後に見直すことや、検針チラシや広報伊豆での丁寧な周知を答弁しました。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "izu-r8-june-15",
+      "level": "detailed",
+      "summary": "令和8年6月定例会の議案第50号「伊豆市消防団員等公務災害補償条例の一部改正について」の詳しい版です。結果は「可決」です。",
+      "body": "「伊豆市消防団員等公務災害補償条例の一部改正について」は令和8年6月定例会に議案第50号として提出・報告され、結果は「可決」でした。議会だより89号では、令和8年6月定例会で審議した議案等として掲載され、結果は「可決」です。同号にこの案件の質疑・答弁の要旨の掲載はないため、公式資料で確認できる範囲にとどめています。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "izu-r8-june-16",
+      "level": "detailed",
+      "summary": "令和8年6月定例会の議案第51号「伊豆市避難行動要支援者名簿情報等の提供に関する条例の制定について」の詳しい版です。結果は「可決」です。",
+      "body": "「伊豆市避難行動要支援者名簿情報等の提供に関する条例の制定について」は令和8年6月定例会に議案第51号として提出・報告され、結果は「可決」でした。議会だより89号では、令和8年6月定例会で審議した議案等として掲載され、結果は「可決」です。同号にこの案件の質疑・答弁の要旨の掲載はないため、公式資料で確認できる範囲にとどめています。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "izu-r8-june-17",
+      "level": "detailed",
+      "summary": "令和8年6月定例会の議案第52号「伊豆市介護保険条例の一部改正について」の詳しい版です。結果は「可決」です。",
+      "body": "「伊豆市介護保険条例の一部改正について」は令和8年6月定例会に議案第52号として提出・報告され、結果は「可決」でした。議会だより89号では、令和8年6月定例会で審議した議案等として掲載され、結果は「可決」です。同号にこの案件の質疑・答弁の要旨の掲載はないため、公式資料で確認できる範囲にとどめています。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R881gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "izu-r8-july-extra-01",
+      "level": "detailed",
+      "summary": "令和8年7月臨時会の議案第53号「令和8年度伊豆市一般会計補正予算（第3回）」の詳しい版です。結果は「可決」です。",
+      "body": "「令和8年度伊豆市一般会計補正予算（第3回）」は令和8年7月臨時会に議案第53号として提出・報告され、結果は「可決」でした。議会だより90号によると補正額は5,400万円で、緊急的な財政支出に備える予備費の増5,000万円と、熊坂小学校雨漏り修繕等維持補修工事400万円が主な内容です。7月24日の臨時会で可決されました。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
+    },
+    {
+      "bill_id": "izu-r8-july-extra-02",
+      "level": "detailed",
+      "summary": "令和8年7月臨時会の議案第54号「令和8年度伊豆市国民健康保険特別会計補正予算（第2回）」の詳しい版です。結果は「可決」です。",
+      "body": "「令和8年度伊豆市国民健康保険特別会計補正予算（第2回）」は令和8年7月臨時会に議案第54号として提出・報告され、結果は「可決」でした。議会だより90号によると補正額は165万円で、国保高額療養費制度改正に伴うシステム改修委託料です。7月24日の臨時会で可決されました。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
+    },
+    {
+      "bill_id": "izu-r8-september-01",
+      "level": "detailed",
+      "summary": "令和8年9月定例会の議案第55号「令和7年度伊豆市一般会計歳入歳出決算の認定について」の詳しい版です。結果は「認定（賛成11・反対2）」です。",
+      "body": "「令和7年度伊豆市一般会計歳入歳出決算の認定について」は令和8年9月定例会に議案第55号として提出・報告され、結果は「認定（賛成11・反対2）」でした。議会だより90号の賛否表では賛成11・反対2で認定され、討論も行われました。同号の決算概要では、令和7年度一般会計の歳入総額は236億4,261万円、歳出総額は226億8,447万円で、全会計の総合計は歳入349億7,968万円、歳出338億7,236万円と掲載されています。基金は積立22億2,006万円、取崩11億9,155万円、年度末残高103億6,802万円（18基金）です。公式資料に載っていない賛否や問答は推測で書いていません。",
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R8111gikaidayori90gou.pdf"
     }
   ],
   "general_questions": [
@@ -915,7 +1541,7 @@
         "上白岩遺跡の保存と活用について",
         "第3次伊豆市総合計画基本構想について"
       ],
-      "answer_summary": null,
+      "answer_summary": "（議会だより89号）文化財保護法に基づき適切な保護・管理に努めており、復元住居は資材や専門職人の確保が困難なため文化財保護審議会で協議していると答弁しました。学校での歴史学習や資料館の企画展で魅力を発信し、保存と活用のバランスを見極めながら文化財保存活用地域計画の策定に向けた検討を進めるとしています。",
       "notice_only": false,
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
       "sort_order": 1
@@ -927,7 +1553,7 @@
       "topics": [
         "道路等地域インフラの持続的な維持管理の中長期の考え方は"
       ],
-      "answer_summary": null,
+      "answer_summary": "（議会だより89号）合併後のまちづくりの主な事業がおおむね完了し、今後は既存施設の維持管理や更新が重要な課題と認識していると答弁しました。道路・橋梁などは長寿命化計画に基づく予防保全型の維持管理を基本とし、補助金や地方債を活用して長寿命化や適正化を図り、AI等の新技術は動向や費用対効果を注視するとしています。",
       "notice_only": false,
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
       "sort_order": 2
@@ -939,7 +1565,7 @@
       "topics": [
         "外国人観光客及び外国人居住者への対応について"
       ],
-      "answer_summary": null,
+      "answer_summary": "（議会だより89号）外国人観光客受入状況調査でも外国語対応ができないなどの結果が出ており、現時点では十分に整っているとはいえないと答弁しました。市ホームページの12か国語対応や多言語音声パンフレット、土肥支所での音声翻訳表示システムの活用を挙げ、今後は庁内の連携体制を強化し受入れや共生に関する施策の検討と支援体制の充実に努めるとしています。",
       "notice_only": false,
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
       "sort_order": 3
@@ -951,7 +1577,7 @@
       "topics": [
         "財産管理(仲間山等)の今後の問題点"
       ],
-      "answer_summary": null,
+      "answer_summary": "（議会だより89号）相続登記がされていないことによる所有者不明土地は把握できていないと答弁しました。定期開催の無料法律相談や「おくやみ窓口」で相続手続きを案内し専門家のアドバイスへの橋渡しを担うほか、固定資産税の納税通知書へのリーフレット同封や市ホームページでの広報で制度の理解と浸透を図っているとしています。",
       "notice_only": false,
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
       "sort_order": 4
@@ -968,7 +1594,7 @@
         "今年もアマモの刈り取りをしますか",
         "土肥のオレンジゾーンについて"
       ],
-      "answer_summary": null,
+      "answer_summary": "（議会だより89号）令和8年度の維持管理業者は有限会社山村種苗園で、造園等の専門知識に精通し適正に管理していると認識していると答弁しました。目土はゴルフ場や公園・校庭でも使われる洗った砂で安全性に問題はなく入れ替える必要はないとし、故意に芝生を傷つける行為があれば使用禁止にしながら適切に補修・管理するとしています。",
       "notice_only": false,
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
       "sort_order": 5
@@ -980,7 +1606,7 @@
       "topics": [
         "上下水道事業の持続可能な運営と料金改定について"
       ],
-      "answer_summary": null,
+      "answer_summary": "（議会だより89号）上下水道料金は全国平均や類似団体との比較では安いものの近隣市町との比較では上回る水準で、現行料金では今後5年間で水道事業は約7億円、下水道事業は約11億円の不足が見込まれ早急な料金の見直しが必要だと答弁しました。市民説明会を土肥支所と修善寺生きいきプラザで3日間開催し、5年に一度は料金改定の必要性を確認するとしています。",
       "notice_only": false,
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
       "sort_order": 6
@@ -992,7 +1618,7 @@
       "topics": [
         "市内小学校のプールの在り方と児童の健全な発育について"
       ],
-      "answer_summary": null,
+      "answer_summary": "（議会だより89号）小学校5校のプールは使用中止で、安全巡回やフェンスの点検・施錠、防犯カメラ等で危険防止を図っていると答弁しました。「ふれっぷ」を活用した授業は今年度年5回計画し、専門指導で実質的な指導時間は確保され泳力等への影響はないと考えており、評価や泳力判断は学習指導要領に基づき教員が行うとしています。",
       "notice_only": false,
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
       "sort_order": 7
@@ -1004,7 +1630,7 @@
       "topics": [
         "料金改定を踏まえた下水道事業の持続性と将来展望"
       ],
-      "answer_summary": null,
+      "answer_summary": "（議会だより89号）令和7年度末時点の市内下水道管の総延長は約153.4kmで法定耐用年数超過管路は4％程度だと答弁しました。既存施設の集約による効率的な運用と個別合併浄化槽による分散処理のベストミックスを進め、今回の料金改定でおよそ1億2,000万円の増収を見込み一般会計からの繰入金の減額に努めるとしています。ストックマネジメント計画に基づく設備更新と白岩浄化センターの設備更新・耐震化も進めています。",
       "notice_only": false,
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R86ippannsitumonntuukokusho.pdf",
       "sort_order": 8
@@ -1017,7 +1643,7 @@
         "水難事故から身を守るための着衣泳法について",
         "ひなた公園にオアシスを"
       ],
-      "answer_summary": null,
+      "answer_summary": "（議会だより90号）中学校は保健体育で多様な領域をバランスよく指導する必要があり水泳の時間確保が難しく、施設維持の負担や安全確保の課題もあると答弁しました。小学校はバス移動の往復に予備時間を活用して授業時数を確保し令和8年度は各校5回を予定しています。着衣泳法は「ふれっぷ」の衛生管理上の課題、未使用プール活用も清掃や移動時間などの課題が多く直ちの実施は困難だが、水難事故防止教育の在り方を引き続き研究するとしています。",
       "notice_only": false,
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
       "sort_order": 1
@@ -1030,7 +1656,7 @@
         "公共施設使用料等の値上げについて",
         "災害死者ゼロを目指す取り組みについて"
       ],
-      "answer_summary": null,
+      "answer_summary": "（議会だより90号）「公の施設」は住民の福祉を増進する目的で利用に供する施設とされ、個々の施設は条例で設置目的等を規定していると答弁しました。現行使用料等はコストバランスや物価上昇、人件費高騰など社会情勢と見合っていないため改定するもので運営経費すべてを使用料等で賄うものではなく、統一的な算定基準に基づき算定することが目的のため改定以外の選択肢は検討していないとしています。",
       "notice_only": false,
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
       "sort_order": 2
@@ -1042,7 +1668,7 @@
       "topics": [
         "令和7年度に残された課題と来年度の予算編成方針について"
       ],
-      "answer_summary": null,
+      "answer_summary": "（議会だより90号）令和7年度の取組は概ね順調で、次年度予算は現状の変化を踏まえ重要度・緊急性・必要性・公益性を検討して反映を判断すると答弁しました。市長は観光を中心とした産業振興や「災害ゼロ」を目指す防災等に言及し、教育長は中伊豆小学校新築や既存施設改善など教育環境整備を重点とするとしています。",
       "notice_only": false,
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
       "sort_order": 3
@@ -1052,10 +1678,10 @@
       "member_name": "波多野靖明",
       "faction": "フロンティア伊豆",
       "topics": [
-        "農作物鳥獣被害の防止対策について",
+        "農作物盗難被害の防止対策について",
         "公衆トイレの維持管理について"
       ],
-      "answer_summary": null,
+      "answer_summary": "（議会だより90号）本年7月に湯ケ島のわさび田で大量のわさび盗難が発生したことに関し、生産者・JA・関係機関と情報共有を図り、注意喚起看板の作製・設置や巡回強化に対応したと答弁しました。JAネットワークを通じたトレーサビリティ確保や不審な流通への取組にも言及し、今後は関係者と連携した地域ぐるみの対応が最大の対策だとしています。",
       "notice_only": false,
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
       "sort_order": 4
@@ -1067,7 +1693,7 @@
       "topics": [
         "地域資源を活かした地方創生と、ふるさと納税・シティプロモーション戦略について"
       ],
-      "answer_summary": null,
+      "answer_summary": "（議会だより90号）ふるさと納税寄附額の伸びの鈍化は返礼品基準の厳格化が要因の一つだと答弁しました。今後は地場産品や体験型商品の事業者支援に取り組み、本市を訪れる機会を増やして移住定住へつながるブランド確立を目指し、ふるさと納税を交流人口拡大の「入口」とするとしています。",
       "notice_only": false,
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
       "sort_order": 5
@@ -1079,7 +1705,7 @@
       "topics": [
         "健康づくり施策と支援事業「伊豆市健康マイレージ」について"
       ],
-      "answer_summary": null,
+      "answer_summary": "（議会だより90号）令和7年度の参加者は162人で前年度144人から18人増加し、ポイントカード提出は475枚だったと答弁しました。協力店舗は商工会を通じ募集し保健師・栄養士が事業所へ直接対話する方法も確保しており、関心の薄かった層への運動習慣定着や健診受診率向上、働き世代の参加につなげるとしています。",
       "notice_only": false,
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
       "sort_order": 6
@@ -1091,7 +1717,7 @@
       "topics": [
         "かかりつけ薬局を活かした健康支援の充実のために"
       ],
-      "answer_summary": null,
+      "answer_summary": "（議会だより90号）薬局・薬剤師とは服薬指導、健康相談窓口、居宅療養管理指導、店頭健康相談会への参画、総合防災訓練への協力などで連携していると答弁しました。かかりつけ薬局は住民に身近な健康相談や診療受診勧奨の役割を担うとし、気軽に相談できるかかりつけ薬局を持てるよう周知・広報していくとしています。",
       "notice_only": false,
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
       "sort_order": 7
@@ -1102,9 +1728,12 @@
       "faction": null,
       "topics": [
         "修善寺駅西口の芝生広場について",
-        "狩野川の清流を守ろう"
+        "狩野川の清流を守ろう",
+        "今年もアマモを刈り取りましたか",
+        "オレンジゾーンについて",
+        "ハラスメント対策について"
       ],
-      "answer_summary": null,
+      "answer_summary": "（議会だより90号）修善寺駅西口芝生広場の目土について、現時点では全面的な入れ替えは考えていないと答弁しました。鉄道で来られる方の玄関口に位置し、地域活性化イベントやキッチンカー出店など多くの皆様に利用され親しまれている芝生広場だとしています。",
       "notice_only": false,
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
       "sort_order": 8
@@ -1237,6 +1866,42 @@
       "notice_only": true,
       "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R812ippannsitumonntuukokusho.pdf",
       "sort_order": 10
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "尾垣和則",
+      "faction": "IZU未来",
+      "topics": [
+        "災害発生時における市の対応について"
+      ],
+      "answer_summary": "（議会だより90号）学校体育館の空調は各校の整備時期を踏まえ順次進め、まず中伊豆小学校と修善寺東地区新小学校の2校を検討中だと答弁しました。避難所利用を前提にガスヒートポンプ方式を基本とし、非常用電源は費用等も考慮して最適な方式を検討しています。給水車は1回2,800リットルを運搬でき1人1日3リットル換算で約930人分、容量350リットルの簡易給水槽への補水では約110人分に対応できる計算だとしています。",
+      "notice_only": false,
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "青木靖",
+      "faction": "フロンティア伊豆",
+      "topics": [
+        "避難所の施設整備の状況は"
+      ],
+      "answer_summary": "（議会だより90号）23か所の指定避難所と4か所の自主避難所を指定し、食料・飲料水・簡易トイレ・簡易ベッド等の備蓄整備や防寒・防暑対策を進めていると答弁しました。旧大東小学校体育館は現状確認と隣接校舎活用の可能性を検討した段階で改善には至っておらず、今後は体育館の改修・校舎活用等を検討し他地区も施設再配置を踏まえ整備を検討するとしています。",
+      "notice_only": false,
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "浅田藤二",
+      "faction": "フロンティア伊豆",
+      "topics": [
+        "地域の担い手不足解消"
+      ],
+      "answer_summary": "（議会だより90号）担い手不足の本質は「人の不足」ではなく「つながりの不足」にあると認識していると答弁しました。イベント中心の活動から脱却し顔の見える関係を築ける「開かれた組織」への転換を図り、協議会が主体的に関われる地域づくりの拠点となるよう伴走型の支援を強化するとしています。中学生世代と大人が日常的に関わる機会の創出や学校と地域の連携、移住者と地域住民が交わる場づくりを後押しするとしています。",
+      "notice_only": false,
+      "source_url": "https://www.city.izu.shizuoka.jp/material/files/group/58/R89ippannsitumonntuukokushoitirann97hennkou.pdf",
+      "sort_order": 11
     }
   ],
   "councilors": [
